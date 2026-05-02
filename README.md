@@ -2,7 +2,7 @@
 
 Welcome to my github profile.
 
-My name is Ricardo Santin-Andrade, a recent computer engineering graduate looking to improve my cloud-computing skills
+My name is Ricardo Santin-Andrade, a recent computer engineering graduate currently improving my cloud-computing skills
 using learntocloud. 
 
 <!--
